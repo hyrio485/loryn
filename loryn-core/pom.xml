@@ -6,7 +6,7 @@
   <parent>
     <groupId>top.loryn</groupId>
     <artifactId>loryn</artifactId>
-    <version>1.0.11.3</version> <!-- loryn -->
+    <version>1.0.11.4</version> <!-- loryn -->
   </parent>
 
   <artifactId>loryn-core</artifactId>
@@ -19,7 +19,7 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 
-    <jackson.version>2.18.2</jackson.version>
+    <jackson.version>2.21.2</jackson.version>
   </properties>
 
   <dependencies>

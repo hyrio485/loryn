@@ -6,7 +6,7 @@
   <parent>
     <groupId>top.loryn</groupId>
     <artifactId>loryn</artifactId>
-    <version>1.0.11.3</version> <!-- loryn -->
+    <version>1.0.11.4</version> <!-- loryn -->
   </parent>
 
   <artifactId>loryn-example</artifactId>
@@ -30,14 +30,14 @@
     <dependency>
       <groupId>com.mysql</groupId>
       <artifactId>mysql-connector-j</artifactId>
-      <version>9.1.0</version>
+      <version>9.7.0</version>
       <scope>runtime</scope>
     </dependency>
 
     <dependency>
       <groupId>ch.qos.logback</groupId>
       <artifactId>logback-classic</artifactId>
-      <version>1.5.16</version>
+      <version>1.5.32</version>
     </dependency>
 
     <dependency>
@@ -50,7 +50,7 @@
     <dependency>
       <groupId>org.junit.jupiter</groupId>
       <artifactId>junit-jupiter-engine</artifactId>
-      <version>5.11.4</version>
+      <version>5.12.2</version>
     </dependency>
   </dependencies>
 
